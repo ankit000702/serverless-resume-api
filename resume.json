@@ -1,0 +1,38 @@
+{
+  "personal": {
+    "name": "Your Name",
+    "headline": "Final-year BSc Computer Science Student",
+    "email": "your.email@example.com",
+    "phone": "+91-XXXXXXXXXX",
+    "location": "India",
+    "summary": "Motivated Computer Science student interested in cloud computing, Python development, data analytics, and software engineering.",
+    "linkedin": "https://www.linkedin.com/in/your-profile",
+    "github": "https://github.com/your-username"
+  },
+  "experience": [
+    {
+      "company": "Your Company",
+      "role": "Your Job Title",
+      "duration": "Month YYYY - Month YYYY",
+      "description": "Replace this sample entry with your actual work experience."
+    }
+  ],
+  "education": [
+    {
+      "institution": "Your College Name",
+      "degree": "BSc Computer Science",
+      "duration": "YYYY - YYYY",
+      "status": "Final Year"
+    }
+  ],
+  "skills": [
+    "Python",
+    "SQL",
+    "AWS",
+    "Amazon API Gateway",
+    "AWS Lambda",
+    "Amazon DynamoDB",
+    "Git",
+    "REST APIs"
+  ]
+}

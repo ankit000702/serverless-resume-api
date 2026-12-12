@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# AWS SAM build output
+.aws-sam/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
